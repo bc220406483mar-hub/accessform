@@ -1,0 +1,41 @@
+# === Sensitive / Local Config ===
+config/database.php
+.env
+*.env
+*.env.local
+
+# === PHP / Composer ===
+vendor/
+composer.lock
+
+# === Logs & Cache ===
+*.log
+*.cache
+/cache/
+/logs/
+/tmp/
+
+# === Database Dumps (keep schema.sql, ignore local dumps) ===
+*.sql.bak
+dump_*.sql
+
+# === OS Files ===
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# === IDE / Editor ===
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+
+# === XAMPP / WAMP local ===
+/xampp/
+/wamp/
+
+# === Node (if any tooling) ===
+node_modules/
+npm-debug.log*

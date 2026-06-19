@@ -1,0 +1,180 @@
+/* ============================================================
+   AccessForm — Accessibility Themes
+   1. High Contrast  (WCAG 1.4.3 — 7:1 ratio)
+   2. Dyslexia-Friendly (OpenDyslexic font)
+   3. Large Text Mode
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap');
+
+/* ── High Contrast Theme ────────────────────────────────── */
+[data-hc="true"] {
+  --bg-root:      #000000;
+  --bg-surface:   #0a0a0a;
+  --bg-card:      #111111;
+  --bg-card-hover:#1a1a1a;
+  --border:       #ffff00;
+  --txt-primary:  #ffffff;
+  --txt-secondary:#ffffff;
+  --txt-muted:    #cccccc;
+  --clr-primary:  #ffff00;
+  --clr-primary-lt:#ffff00;
+  --clr-primary-dk:#e6e600;
+  --clr-secondary: #00ffff;
+  --clr-success:  #00ff88;
+  --clr-warning:  #ffaa00;
+  --clr-error:    #ff4444;
+  --focus-ring:   0 0 0 3px #ffff00;
+  --glow:         0 0 16px rgba(255,255,0,.4);
+}
+
+[data-hc="true"] .navbar {
+  background: #000 !important;
+  border-bottom: 2px solid #ffff00 !important;
+}
+[data-hc="true"] .btn-primary {
+  background: #ffff00 !important;
+  color: #000 !important;
+  border-color: #ffff00 !important;
+  font-weight: 700;
+}
+[data-hc="true"] .btn-primary:hover {
+  background: #e6e600 !important;
+  box-shadow: 0 0 0 3px #fff !important;
+}
+[data-hc="true"] .btn-secondary {
+  background: #000 !important;
+  color: #ffff00 !important;
+  border: 2px solid #ffff00 !important;
+}
+[data-hc="true"] .form-control {
+  background: #111 !important;
+  color: #fff !important;
+  border: 2px solid #ffff00 !important;
+}
+[data-hc="true"] .form-control:focus {
+  border-color: #fff !important;
+  box-shadow: 0 0 0 3px #ffff00 !important;
+}
+[data-hc="true"] .card {
+  border: 2px solid #ffff00 !important;
+  background: #111 !important;
+}
+[data-hc="true"] a { color: #00ffff !important; }
+[data-hc="true"] a:hover { color: #ffff00 !important; }
+[data-hc="true"] .badge-active   { background: #004400 !important; color: #00ff88 !important; border: 1px solid #00ff88; }
+[data-hc="true"] .badge-draft    { background: #222 !important; color: #ccc !important; border: 1px solid #ccc; }
+[data-hc="true"] .sidebar-link.active { color: #ffff00 !important; }
+[data-hc="true"] thead th { background: #000 !important; color: #ffff00 !important; border-bottom: 2px solid #ffff00 !important; }
+[data-hc="true"] tbody td { border-bottom: 1px solid #333 !important; }
+[data-hc="true"] .sidebar { background: #000 !important; border-right: 2px solid #ffff00 !important; }
+[data-hc="true"] .gradient-text {
+  background: none !important;
+  -webkit-text-fill-color: #ffff00 !important;
+  color: #ffff00 !important;
+}
+[data-hc="true"] .hero-badge { border-color: #ffff00 !important; color: #ffff00 !important; }
+[data-hc="true"] .rating-btn { border-color: #ffff00 !important; }
+[data-hc="true"] .rating-btn:hover,
+[data-hc="true"] .rating-btn.selected {
+  background: #ffff00 !important; color: #000 !important;
+}
+
+/* ── Dyslexia-Friendly Theme (Atkinson Hyperlegible) ─────── */
+[data-dyslexia="true"] {
+  --font: 'Atkinson Hyperlegible', sans-serif;
+  font-family: 'Atkinson Hyperlegible', sans-serif !important;
+}
+[data-dyslexia="true"] * {
+  font-family: 'Atkinson Hyperlegible', sans-serif !important;
+  letter-spacing: 0.06em !important;
+  word-spacing: 0.12em !important;
+  line-height: 1.85 !important;
+}
+[data-dyslexia="true"] p,
+[data-dyslexia="true"] li,
+[data-dyslexia="true"] label,
+[data-dyslexia="true"] td {
+  font-size: 1.05rem !important;
+}
+[data-dyslexia="true"] .form-control {
+  font-size: 1.05rem !important;
+  line-height: 1.8 !important;
+}
+/* Pastel background easier on eyes */
+[data-dyslexia="true"] {
+  --bg-root:     #fef9ec;
+  --bg-surface:  #fffdf5;
+  --bg-card:     rgba(255,253,240,.9);
+  --txt-primary: #1a1009;
+  --txt-secondary:#3a2e1a;
+  --border:      rgba(0,0,0,.12);
+}
+[data-dyslexia="true"] .navbar { background: rgba(254,249,236,.92) !important; }
+
+/* ── Large Text Mode ────────────────────────────────────── */
+[data-large-text="true"] {
+  font-size: 18px !important;
+}
+[data-large-text="true"] .form-control { font-size: 1.1rem !important; padding: .85rem 1.1rem !important; }
+[data-large-text="true"] .btn          { font-size: 1rem !important; padding: .8rem 1.6rem !important; }
+[data-large-text="true"] .text-sm      { font-size: 1rem !important; }
+[data-large-text="true"] thead th      { font-size: .9rem !important; }
+
+/* ── Reduced Motion ─────────────────────────────────────── */
+[data-reduced-motion="true"] *,
+[data-reduced-motion="true"] *::before,
+[data-reduced-motion="true"] *::after {
+  animation: none !important;
+  transition-duration: .01ms !important;
+}
+
+/* ── Accessibility Toolbar ──────────────────────────────── */
+.a11y-toolbar {
+  position: fixed; bottom: 1.5rem; left: 1.5rem; z-index: 500;
+}
+.a11y-toolbar__toggle {
+  width: 52px; height: 52px; border-radius: 50%;
+  background: var(--clr-primary); color: #fff;
+  border: none; cursor: pointer; font-size: 1.3rem;
+  box-shadow: var(--shadow); display: flex; align-items: center; justify-content: center;
+  transition: all .25s;
+}
+.a11y-toolbar__toggle:hover { background: var(--clr-primary-dk); transform: scale(1.08); }
+
+.a11y-toolbar__panel {
+  position: absolute; bottom: 64px; left: 0;
+  background: var(--bg-surface); border: 1px solid var(--border);
+  border-radius: var(--radius-lg); padding: 1rem;
+  min-width: 240px; box-shadow: var(--shadow);
+  animation: fadeUp .25s ease;
+}
+.a11y-toolbar__panel[hidden] { display: none; }
+.a11y-toolbar__title {
+  font-size: .75rem; text-transform: uppercase; letter-spacing: .06em;
+  color: var(--txt-muted); font-weight: 700; margin-bottom: .75rem;
+}
+.a11y-option {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: .5rem 0; border-bottom: 1px solid var(--border);
+  font-size: .875rem;
+}
+.a11y-option:last-child { border-bottom: none; padding-bottom: 0; }
+.a11y-option__label { color: var(--txt-primary); }
+
+/* Toggle switch */
+.toggle-switch { position: relative; display: inline-block; width: 44px; height: 24px; }
+.toggle-switch input { opacity: 0; width: 0; height: 0; }
+.toggle-slider {
+  position: absolute; inset: 0;
+  background: var(--border); border-radius: 24px;
+  cursor: pointer; transition: .3s;
+}
+.toggle-slider:before {
+  content: ''; position: absolute;
+  width: 18px; height: 18px; left: 3px; top: 3px;
+  background: #fff; border-radius: 50%; transition: .3s;
+}
+.toggle-switch input:checked + .toggle-slider { background: var(--clr-primary); }
+.toggle-switch input:checked + .toggle-slider:before { transform: translateX(20px); }
+.toggle-switch input:focus-visible + .toggle-slider { box-shadow: var(--focus-ring); }
